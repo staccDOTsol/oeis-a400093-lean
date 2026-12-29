@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # OEIS A400093 (Lean 4.37.1)
 
 Standalone, zero-import Lean `4.37.1` formalization targeting `google-deepmind/formal-conjectures#12795` (OEIS A400093: subset-sum self-counting sequence).
